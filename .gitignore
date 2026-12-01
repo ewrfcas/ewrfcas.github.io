@@ -1,0 +1,9 @@
+# Private CV copies for personal sharing; never published with the site.
+data/resume_ccj_latest.pdf
+data/resume_ccj_latest.tex
+data/resume_ccj_latest.prev.pdf
+data/resume_ccj_latest.prev.tex
+data/resume_ccj_latest.log
+data/resume_ccj_latest.synctex*
+
+.DS_Store
